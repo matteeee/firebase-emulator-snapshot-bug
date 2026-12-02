@@ -1,0 +1,9 @@
+{
+  "name": "firestore-emulator-snapshots-in-sync-bug",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal reproduction: the Firestore emulator fires snapshotsInSync() while only part of an atomic batch has been delivered.",
+  "dependencies": {
+    "firebase": "13.4.0"
+  }
+}
